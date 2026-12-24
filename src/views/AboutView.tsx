@@ -4,6 +4,39 @@ import { teacherProfileData } from '../data/profile';
 import { academicPublicationsData, academicThesesData } from '../data/publications';
 import { GraduationCap, Award, ExternalLink, ChevronDown, ChevronUp, BookOpen, Layers, Cpu, Sparkles, FolderCode, Video } from 'lucide-react';
 
+const personalWritings = [
+  {
+    id: 'nostalgia-de-los-laberintos-matematicos',
+    title: 'Nostalgia de los laberintos matemáticos',
+    description: 'Un ensayo filosófico personal sobre las matemáticas, la comprensión y el lugar del ser humano en la era de la inteligencia artificial.',
+    author: 'Daniel Bustos',
+    publishedAt: '2026-12-24',
+    dateLabel: '24 de diciembre de 2026',
+    paragraphs: [
+        "Durante mucho tiempo sentía la investigación matemática como una parte esencial de mi vida. Porque desde que me sumergí en el aprendizaje serio de las matemáticas me atraía profundamente pensar en preguntas y problemas interesantes. Algunas veces podían ser difíciles y otras no tanto, no aspiraba esencialmente a resolver grandes problemas, pero sí que tuvieran una estructura capaz de cautivarme.",
+        "Siempre sentí afinidad por ciertos tipos de problemas. Los topológicos, por ejemplo, me resultaban especialmente atractivos y contrario a lo que comúnmente manifiestan los estudiantes de los pregrados en matemáticas a mí me resultaban una combinación natural entre intuición, estructura y abstracción que me permitía sentir fluidez al abordarlos.",
+        "Los problemas algebraicos, en cambio, no siempre me cautivaban del mismo modo, aunque paradójicamente muchas veces sentía que tenía una mayor habilidad para resolverlos. Casualmente, para finalizar mi pregrado en matemáticas en la Universidad del Tolima mi orientador del trabajo de grado, el profesor Arnold Oostra, me propone un tema de estudio que enlaza varias ramas de las matemáticas fundamentadas en lógica, topología y álgebra: Los topos de Grothendieck.",
+        "Comprender los mundos posibles definidos de una lógica propia, con una matemática interna distinta de la lógica clásica subyacente a la teoría de conjuntos, fue un punto crucial para mi madurez intelectual. Sin duda, en muchas ocasiones se me presentan conceptos en la vida cotidiana que evidencio una analogía clara en la teoría de categorías o en ese concepto trascendental y unificador de haz que define los topos de Grothendieck.",
+        "Como olvidar el video que tenía mi cabeza con los topos que mi esposa, novia en ese entonces, hace una representación en madera de un libro, pintada a mano, en cuya caratula decía “Los Topos de Grothendieck” y cuyo contenido no era más que un álbum fotográfico de 2 fotografías juntos. Sentía que unificaban toda la teoría que había estudiado en el pregrado y que captaban, sintetizaban lo esencial de los conceptos que atravesaban continuamente los problemas en matemáticas.",
+        "Posteriormente, me abro paso en un mundo académico donde poco se hablaba de aquellos universos matemáticos de las lógicas no clásicas y, como en esas historias de amores imposibles, tuve que dejarlos atrás, aunque en el fondo nunca llegara a olvidarlos del todo. Así fui encontrándome con nuevas historias, con nuevos amores, importantes al comienzo pero quizá un poco pasajeros: las álgebras conmutativas y no conmutativas, los módulos, las categorías —presentadas ahora con otro rostro y otro propósito—, la dualidad de Matlis (título de mi tesis de maestría) entre muchos otros.",
+        "Y luego estaba mi área de formación doctoral, la geometría diferencial, donde los problemas me parecían intelectualmente muy bellos, pero también considerablemente más exigentes. Allí la sensación era distinta: me interesaban profundamente, pero tenía menos confianza en mi capacidad para avanzar con la misma soltura como la sentía en esos universos de mis amores pasados. Y resulta curioso que, aunque intentara ir en otra dirección, muchas veces fuera visto como alguien de geometría diferencial que venía del álgebra y que, de una u otra manera, terminaba regresando siempre a ella. O quizá era yo quien lo percibía así; no lo sé.",
+        "Y bien creo que vale aclarar, para algún lector de este ensayo ajeno al mundo académico de las matemáticas se considera que un matemático (por lo menos en la matemática hasta hoy septiembre-octubre hasta 2026) pertenece (estudia y realiza desarrollos teóricos) esencialmente alguna de las grandes áreas como geometría, algebra, lógica, análisis, entre muchas otras y sí hay puentes entre las áreas pero es realmente complejo y profundo pasar de una área a otra, así como comprender los desarrollos recientes de otras área a las que no pertenece, es así que cuando se establecen estos puentes que se obtienen grandes avances en esa construcción de haz en matemáticas.",
+        "Mirando atrás después de pasar por este recorrido académico considero que siempre he sentido especial atracción por las dualidades, inclusive las dualidades cotidianas que nos envuelven a todos los seres humanos, y particularmente, las dualidades que se presentan entre dos categorías esencialmente distintas de objetos, esa posibilidad de desplazarse entre dos lenguajes, de ir hacia los objetos duales y regresar, me parece especialmente estimulante.",
+        "No creo que lo que preserve en mí este dado solamente por el alcance de la creación de un teorema nuevo, o la demostración de un resultado importante sino la comprensión, en el disfrute, en la frustración y los haces de luz que llegan algunas veces dados por la claridad de conceptos, considero que eso es lo que se preserva a la larga. Esta muy lejos de cómo se están construyendo los resultados en las ultimas semanas por las inteligencias artificiales generativas y que es en esencia mucho de lo que mencionan varios críticos hoy a como se están dando estos avances, lo fundamental no es el resultado sino el crecimiento y avances teóricos que se logran para el alcance del mismo.",
+        "Quisiera entonces hablar un poco mas del tema moda del momento, las Inteligencias Artificiales generativas y las matemáticas, para lo cual me gustaría entonces ubicarme en pocos años atrás, en donde ya me encuentro concentrado en la enseñanza de las matemáticas para adolescentes en una institución publica en Colombia (las razones, el transcurrir, y demás detalles de esta inmersión y experiencias la dejaré para otro escrito que algún día tal vez escriba o que solo escriba en mis pensamientos).",
+        "Este marco es importante mencionarlo porque evidencia que esta posición significa que progresivamente me alejo de la investigación académica en matemáticas tradicional, de los seminarios, muchas de las conversaciones especializadas y, sobre todo, de ese contacto constante con la teoría que permite mantener vivos ciertos lenguajes matemáticos.",
+        "En primera instancia me indignaba – o me indigna- alejarme de la investigación académica y algunos momentos intenté regresar. Sentía que había ideas provenientes de mi doctorado y de mi etapa postdoctoral que todavía no había terminado de comprender del todo. Quedaban estructuras, relaciones y problemas que seguían presentes en mi cabeza. Hace poco en las vacaciones decidí dedicar una parte importante de mi tiempo a retomarlos.",
+        "Pero aun así, avanzar era muy lento este proceso. No se trataba solamente de falta de tiempo. La matemática avanzada exige reconstrucción. Así que era necesario volver a leer cartas del pasado para recordar cómo se habían construido estas relaciones, recordar definiciones, recordar resultados, demostraciones.",
+        "Particularmente, estaba intentando comprender ciertas relaciones entre estructuras (de geometría diferencial y álgebra) y concluir ciertas ideas que consideraba terminarían enlazándose en la comprensión de un objeto. El asunto me cautivaba, así que después del trabajo también intentaba continuar, pero sin una rutina constante me resultaba muy difícil. Cada interrupción me obligaba a regresar parcialmente al punto anterior, y ese movimiento de ida y vuelta por la teoría terminaba haciendo el proceso poco eficiente.",
+        "Fue en ese contexto cuando comencé a apoyarme en herramientas de inteligencia artificial, creo que esencialmente en ChatGPT y no puedo saber el modelo que usaba, antes solamente las había utilizado como herramienta para producir materiales pedagógicos en el aula de clases. Y para mi sorpresa si hacia muchas cosas y desarrollaba teoría, obtenía múltiples resultados que parecían en esencia correctos, pero cuando los miraba mas a fondo resultaba difícil de comprender porque usaba aspectos teóricos que no eran muy familiares para mí. Pero claro, estaba la misma IA que me ayudaba a comprenderlos, sin embargo, un aspecto que es realmente molesto es que al indagarlo o refutarlo generalmente me daba la razón y no se presentaba terco, totalmente flexible.",
+        "En mi caso considero que algunos saltos en mi comprensión se dan por la inflexibilidad de los textos teóricos y sus autores puesto que una frase, una ecuación, una solución simplemente dada por una afirmación que “debe” ser cierta por estar contenida en el texto pensada por el autor experto me hacían dar vueltas en la cabeza hasta que llega ese rayo de luz fugas que abren el paisaje teórico y mental.",
+        "Actualmente, hemos visto que los modelos de lenguaje de las inteligencias artificiales han evolucionado a tal punto de avanzar muy rápidamente en los desarrollos teóricos a tal punto de demostrar un problema del milenio como el de las ecuaciones de Navier-Stokes. A este punto parece que entramos en una nueva era de las matemáticas, una apoyada fundamentalmente por las nuevos modelos o herramientas que aparecerán.",
+        "Yo realmente, soy muy positivo en el aspecto que la exposición de desarrollos teóricos y aplicados serán cada vez más rápidos y con aplicación factible a nuestra vida cotidiana, pero bastante pesimista en muchos otros aspectos, como la concentración mas condensada del poder, del conocimiento, del control hasta de nuestras decisiones individuales.",
+        "Finalizando este escrito hablando de matemáticas puras, es ineludible el cambio en la forma de trabajo (hasta del trabajo en sí  jeje), en la manera de investigar que creo y sin lugar a dudas quita del centro al ser humano y como consecuencia se pierde en gran medida esa capacidad de determinación, perseverancia y creatividad en esos laberintos oscuros para alcanzar la luz. O tal vez aunque no lo logro ver logremos tener una sociedad mas justa, mas libre, tal vez sea una manera para lograr que como seres individuales logremos unificarnos en un haz mas estructurado, menos paradójico."
+    ],
+  },
+];
+
 interface AboutViewProps {
   onNavigate: (space: SpaceType) => void;
 }
@@ -41,9 +74,37 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
         <h2 id="escritos-personales-title" className="text-2xl font-bold text-[#1A1A1A] tracking-tight">
           Escritos personales
         </h2>
-        <p className="text-base sm:text-lg text-[#666666] leading-relaxed">
-          Próximamente compartiré aquí mis ensayos y reflexiones personales.
-        </p>
+        <div className="border border-[#E5E5E5] bg-white divide-y divide-[#E5E5E5]">
+          {personalWritings.map((writing) => (
+            <article key={writing.id} id={writing.id}>
+              <details className="group">
+                <summary className="list-none [&::-webkit-details-marker]:hidden cursor-pointer p-5 sm:p-6 flex items-start justify-between gap-4 hover:bg-[#F9F9F9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#246b73] transition-colors">
+                  <div className="min-w-0 space-y-2">
+                    <div className="flex items-center gap-2 text-xs font-mono text-[#666666]">
+                      <BookOpen className="w-4 h-4 flex-shrink-0" aria-hidden="true" />
+                      <time dateTime={writing.publishedAt}>{writing.dateLabel}</time>
+                    </div>
+                    <h3 className="text-lg sm:text-xl font-semibold tracking-tight text-[#1A1A1A]">{writing.title}</h3>
+                    <p className="text-sm sm:text-base leading-relaxed text-[#666666]">{writing.description}</p>
+                    <span className="inline-flex items-center gap-2 text-sm font-medium text-[#246b73]">
+                      <span className="group-open:hidden">Leer ensayo</span>
+                      <span className="hidden group-open:inline">Ocultar ensayo</span>
+                    </span>
+                  </div>
+                  <ChevronDown className="w-5 h-5 mt-1 text-[#246b73] flex-shrink-0 transition-transform group-open:rotate-180" aria-hidden="true" />
+                </summary>
+                <div className="border-t border-[#E5E5E5] px-5 py-8 sm:px-10 sm:py-10">
+                  <div className="max-w-[68ch] mx-auto space-y-6 text-base sm:text-lg leading-relaxed text-[#333333] font-serif">
+                    <p className="font-sans text-sm text-[#666666]">Por {writing.author}</p>
+                    {writing.paragraphs.map((paragraph, index) => (
+                      <p key={index}>{paragraph}</p>
+                    ))}
+                  </div>
+                </div>
+              </details>
+            </article>
+          ))}
+        </div>
       </section>
 
       {/* Formación Académica Compacta - Sin fechas en la vista principal */}
