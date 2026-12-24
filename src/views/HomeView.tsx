@@ -22,13 +22,24 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Portada */}
           <div className="lg:col-span-7 flex flex-col justify-center text-left">
-            <span className="text-[11px] uppercase tracking-[0.25em] text-[#888888] font-mono mb-3 block">
-              {teacherProfileData.role}
-            </span>
-
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-light leading-[1.15] tracking-tight mb-5 text-[#1A1A1A]">
-              {teacherProfileData.name}
-            </h1>
+            <div className="flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-6 mb-6">
+              <img
+                src={new URL('../../assets/retrato-daniel-bustos.jpg', import.meta.url).href}
+                alt="Retrato de Daniel Bustos junto al lago"
+                width={144}
+                height={144}
+                className="w-28 h-28 sm:w-36 sm:h-36 shrink-0 rounded-full object-cover border border-[#E5E5E5]"
+                decoding="async"
+              />
+              <div className="min-w-0">
+                <span className="text-[11px] uppercase tracking-[0.25em] text-[#888888] font-mono mb-3 block">
+                  {teacherProfileData.role}
+                </span>
+                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-light leading-[1.15] tracking-tight text-[#1A1A1A]">
+                  {teacherProfileData.name}
+                </h1>
+              </div>
+            </div>
 
             <blockquote className="text-lg sm:text-xl text-[#444444] font-normal leading-relaxed mb-8 max-w-xl border-l-2 border-[#1A1A1A] pl-4 italic font-serif">
               “{teacherProfileData.introQuote}”
@@ -93,21 +104,6 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      <figure className="relative ml-auto w-full max-w-[620px] -mb-28" aria-label="Ilustración del patio de la institución">
-        <img
-          src={new URL('../../assets/Captura de pantalla 2026-08-30 125707.png', import.meta.url).href}
-          alt="Daniel sentado en el patio de la institución, en una ilustración 3D."
-          width={1088}
-          height={550}
-          loading="lazy"
-          decoding="async"
-          className="block w-full h-auto"
-          style={{
-            maskImage: 'radial-gradient(ellipse 70% 75% at 55% 48%, black 42%, transparent 72%)',
-            WebkitMaskImage: 'radial-gradient(ellipse 70% 75% at 55% 48%, black 42%, transparent 72%)',
-          }}
-        />
-      </figure>
 
     </div>
   );
