@@ -36,6 +36,16 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
         ))}
       </div>
 
+      {/* Escritos personales */}
+      <section id="escritos-personales" aria-labelledby="escritos-personales-title" className="space-y-4 pt-8 border-t border-[#E5E5E5]">
+        <h2 id="escritos-personales-title" className="text-2xl font-bold text-[#1A1A1A] tracking-tight">
+          Escritos personales
+        </h2>
+        <p className="text-base sm:text-lg text-[#666666] leading-relaxed">
+          Próximamente compartiré aquí mis ensayos y reflexiones personales.
+        </p>
+      </section>
+
       {/* Formación Académica Compacta - Sin fechas en la vista principal */}
       <section className="space-y-6 pt-8 border-t border-[#E5E5E5]">
         <div>
